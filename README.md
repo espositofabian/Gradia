@@ -53,20 +53,6 @@ Gradia allows you to quickly modify screenshots of application windows to put th
 
 > [!IMPORTANT]
 > The [GNOME Code of Conduct](https://conduct.gnome.org) applies to this project, including this repository.
-## Automatically Open the App After Taking a Screenshot
-
-If you'd like Gradia to **open automatically** after taking a screenshot, you can set up a custom keyboard shortcut:
-
-1. Go to **Settings** → **Keyboard** → **View and Customize Shortcuts** → **Custom Shortcuts**.
-2. Click the **+** button to create a new shortcut.
-3. Set the **Name** to something like *Open Gradia with Screenshot*.
-4. For the **Command**, enter:
-
-   ```
-   flatpak run be.alexandervanhee.gradia --screenshot=INTERACTIVE
-   ```
-   (You can also use `--screenshot=FULL` to take a screenshot of all existing screens instantly.)
-5. Assign a keyboard shortcut of your choice (`Ctrl + Print` should be free by default).
 
 ## Screenshots
 
@@ -90,5 +76,4 @@ If you'd like Gradia to **open automatically** after taking a screenshot, you ca
 2. Click the **Clone Repository** button at the bottom right and enter the repository URL.
 3. Once cloned, locate the dropdown menu next to the `be.alexandervanhee.gradia.json` text at the top of the screen.
 4. In the dropdown, use the **Active Configuration** option to select either the *Devel* Flatpak build file or the regular one, then press the **Run** button.
-   The *Devel* configuration includes everything required for OCR.
 

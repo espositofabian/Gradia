@@ -6,7 +6,7 @@
       <summary>Current drawing mode</summary>
     </key>
     <key name="tool-config" type="a{ss}">
-      <default>{'tool_highlighter': "{\"mode\": \"HIGHLIGHTER\", \"size\": 14, \"primary_color\": [0.96, 0.83, 0.18, 0.4], \"fill_color\": [1.0, 1.0, 1.0, 1.0], \"border_color\": [0.0, 0.0, 0.0, 1.0]}", 'tool_number': "{\"mode\": \"NUMBER\", \"size\": 14, \"primary_color\": [0.0, 0.0, 0.0, 1.0], \"fill_color\": [1.0, 1.0, 1.0, 1.0], \"border_color\": [0.0, 0.0, 0.0, 0.0]}", 'tool_circle': "{\"mode\": \"CIRCLE\", \"size\": 14, \"primary_color\": [1.0, 1.0, 1.0, 1.0], \"fill_color\": [1.0, 1.0, 1.0, 1.0], \"border_color\": [0.0, 0.0, 0.0, 1.0]}", 'tool_square': "{\"mode\": \"SQUARE\", \"size\": 14, \"primary_color\": [1.0, 1.0, 1.0, 1.0], \"fill_color\": [1.0, 1.0, 1.0, 1.0], \"border_color\": [0.0, 0.0, 0.0, 1.0]}", 'tool_arrow': "{\"mode\": \"ARROW\", \"size\": 14, \"primary_color\": [0.0, 0.0, 0.0, 1.0], \"fill_color\": [1.0, 1.0, 1.0, 1.0], \"border_color\": [0.0, 0.0, 0.0, 1.0]}", 'tool_line': "{\"mode\": \"LINE\", \"size\": 14, \"primary_color\": [0.0, 0.0, 0.0, 1.0], \"fill_color\": [1.0, 1.0, 1.0, 1.0], \"border_color\": [0.0, 0.0, 0.0, 1.0]}", 'tool_pen': "{\"mode\": \"PEN\", \"size\": 14, \"primary_color\": [0.0, 0.0, 0.0, 1.0], \"fill_color\": [1.0, 1.0, 1.0, 1.0], \"border_color\": [0.0, 0.0, 0.0, 1.0]}"}</default>
+      <default>{'tool_highlighter': "{\"mode\": \"HIGHLIGHTER\", \"size\": 14, \"primary_color\": [0.96, 0.83, 0.18, 0.4], \"fill_color\": [1.0, 1.0, 1.0, 1.0], \"border_color\": [0.0, 0.0, 0.0, 1.0]}", 'tool_number': "{\"mode\": \"NUMBER\", \"size\": 14, \"primary_color\": [0.0, 0.0, 0.0, 1.0], \"fill_color\": [1.0, 1.0, 1.0, 1.0], \"border_color\": [0.0, 0.0, 0.0, 0.0]}", 'tool_circle': "{\"mode\": \"CIRCLE\", \"size\": 14, \"primary_color\": [1.0, 1.0, 1.0, 1.0], \"fill_color\": [1.0, 1.0, 1.0, 1.0], \"border_color\": [0.0, 0.0, 0.0, 1.0]}", 'tool_square': "{\"mode\": \"SQUARE\", \"size\": 14, \"primary_color\": [1.0, 1.0, 1.0, 1.0], \"fill_color\": [1.0, 1.0, 1.0, 1.0], \"border_color\": [0.0, 0.0, 0.0, 1.0]}", 'tool_arrow': "{\"mode\": \"ARROW\", \"size\": 14, \"primary_color\": [0.0, 0.0, 0.0, 1.0], \"fill_color\": [1.0, 1.0, 1.0, 1.0], \"border_color\": [0.0, 0.0, 0.0, 1.0]}", 'tool_pen': "{\"mode\": \"PEN\", \"size\": 14, \"primary_color\": [0.0, 0.0, 0.0, 1.0], \"fill_color\": [1.0, 1.0, 1.0, 1.0], \"border_color\": [0.0, 0.0, 0.0, 1.0]}"}</default>
       <summary>Dictionary of tool configuration strings</summary>
     </key>
     <key name="image-padding" type="i">
@@ -52,6 +52,10 @@
       <default>''</default>
       <summary>Folder to use for recent picker</summary>
     </key>
+    <key name="last-save-folder" type="s">
+      <default>''</default>
+      <summary>Folder the last image was saved to</summary>
+    </key>
     <key name="export-format" type="s">
       <default>'png'</default>
       <summary>The export format for the Save button</summary>
@@ -69,12 +73,21 @@
       <summary>Whether to trash all taken screenshots from the current session on close.</summary>
     </key>
     <key name="exit-method" type="s">
+      <choices>
+        <choice value="confirm"/>
+        <choice value="copy"/>
+        <choice value="none"/>
+      </choices>
       <default>'confirm'</default>
       <summary>Method of how the app exists.</summary>
     </key>
     <key name="overwrite-screenshot" type="b">
       <default>false</default>
       <summary>Overwrite currently opened screenshot on close</summary>
+    </key>
+    <key name="close-after-copy" type="b">
+      <default>false</default>
+      <summary>Close the window after copying the image</summary>
     </key>
     <key name="custom-export-command" type="s">
       <default>''</default>
@@ -113,6 +126,9 @@
     <key name="source-snippet-style-scheme" type="s">
       <default>'Adwaita'</default>
       <summary>Color scheme of the source snippet</summary>
+    </key>
+    <key name="run-in-background" type="b">
+      <default>false</default>
     </key>
     <key name="trained-data" type="s">
       <default>'eng'</default>
